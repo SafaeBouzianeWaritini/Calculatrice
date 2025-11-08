@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF7F9"
+    tools:context=".TemperatureActivity">
+
+    <!-- Titre -->
+    <TextView
+        android:id="@+id/title_temp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Conversion de Température"
+        android:textColor="@color/black"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="24dp"/>
+
+    <!-- Zone d'entrée -->
+    <EditText
+        android:id="@+id/input_temperature"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Entrez une valeur"
+        android:inputType="numberDecimal"
+        android:textAlignment="center"
+        android:textSize="28sp"
+        android:textColor="@color/black"
+        android:backgroundTint="#660B5A"
+        android:layout_margin="24dp"
+        android:layout_below="@id/title_temp"/>
+
+    <!-- Sélection de l'unité d'entrée -->
+    <Spinner
+        android:id="@+id/spinner_from"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/input_temperature"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#73947D"
+        android:spinnerMode="dropdown" />
+
+    <!-- Sélection de l'unité de sortie -->
+    <Spinner
+        android:id="@+id/spinner_to"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/input_temperature"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="24dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#73947D"
+        android:spinnerMode="dropdown" />
+
+    <!-- Bouton Convertir -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/button_convert"
+        android:layout_width="200dp"
+        android:layout_height="72dp"
+        app:cornerRadius="36dp"
+        android:text="Convertir"
+        android:textColor="@color/white"
+        android:backgroundTint="#0C5B34"
+        android:textSize="22sp"
+        android:layout_below="@id/spinner_from"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp"/>
+
+    <!-- Résultat -->
+    <TextView
+        android:id="@+id/result_temp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Résultat : 0 °C"
+        android:textSize="32sp"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:layout_below="@id/button_convert"
+        android:layout_marginTop="24dp"/>
+
+    <!-- Bouton Retour -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/button_back_temp"
+        android:layout_width="200dp"
+        android:layout_height="72dp"
+        app:cornerRadius="36dp"
+        android:text="Retour"
+        android:textColor="@color/white"
+        android:backgroundTint="#660B5A"
+        android:textSize="20sp"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/result_temp"
+        android:layout_marginTop="32dp"/>
+
+</RelativeLayout>
